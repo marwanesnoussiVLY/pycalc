@@ -8,4 +8,7 @@ def addition(op1,op2):
 	return resul_addition
 
 
-	
+def soustraction(op1,op2):
+	resul_soustraction = op1+op2
+	return resul_soustraction
+
