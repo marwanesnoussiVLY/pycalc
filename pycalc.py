@@ -23,7 +23,8 @@ def soustraction(op1,op2):
 
 
 def multiplication(op1,op2):
-	resul_multiplication = op1*op2
+	for x in range(0,op2):
+		resul_multiplication = resul_multiplication + op1
 	return resul_multiplication
 
 def division(op1,op2):
