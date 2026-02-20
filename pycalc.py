@@ -3,13 +3,13 @@ def initialisation_calcul(op1,opm,op2):
 		resul_final = addition(op1,op2)
 	return resul_final
 	if opm == '-':
-		resul_final = addition(op1,op2)
+		resul_final = soustraction(op1,op2)
 	return resul_final
 	if opm == '*':
-		resul_final = addition(op1,op2)
+		resul_final = multiplication(op1,op2)
 	return resul_final
 	if opm == '/':
-		resul_final = addition(op1,op2)
+		resul_final = division(op1,op2)
 	return resul_final
 
 def addition(op1,op2):
@@ -25,3 +25,11 @@ def soustraction(op1,op2):
 def multiplication(op1,op2):
 	resul_multiplication = op1*op2
 	return resul_multiplication
+
+def division(op1,op2):
+	if op2 == 0:
+		print('Martel ne va pas être content...')
+	else:
+		resul_division = op1/op2
+	return resul_division
+
